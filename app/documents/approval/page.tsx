@@ -206,7 +206,7 @@ const fetchDocuments = async () => {
   setIsLoading(true);
   try {
     const response = await fetch(
-      "https://script.google.com/macros/s/AKfycbxspyd0vmsjNnBkXLQmGc8FG-AQUV1cI1FDl4dZKfLgDSgjMGHwJ-VUkSIvXDWeXQn73A/exec?sheet=Approval%20Documents"
+      "https://script.google.com/macros/s/AKfycbxmteEFbHN2f-iczl5LlnG5qwBeJ_MT_KLKRhPQe9p94BA0TfnhkTcU0ixkMXyZ7p4cFw/exec?sheet=Approval%20Documents"
     );
     const data = await response.json();
 
@@ -283,7 +283,7 @@ const handleApprove = async (docId: number) => {
     setIsLoading(true);
     
     const response = await fetch(
-      `https://script.google.com/macros/s/AKfycbxspyd0vmsjNnBkXLQmGc8FG-AQUV1cI1FDl4dZKfLgDSgjMGHwJ-VUkSIvXDWeXQn73A/exec`,
+      `https://script.google.com/macros/s/AKfycbxmteEFbHN2f-iczl5LlnG5qwBeJ_MT_KLKRhPQe9p94BA0TfnhkTcU0ixkMXyZ7p4cFw/exec`,
       {
         method: "POST",
         headers: {
@@ -354,7 +354,7 @@ const handleReject = async (docId: number) => {
     setIsLoading(true);
     
     const response = await fetch(
-      `https://script.google.com/macros/s/AKfycbxspyd0vmsjNnBkXLQmGc8FG-AQUV1cI1FDl4dZKfLgDSgjMGHwJ-VUkSIvXDWeXQn73A/exec`,
+      `https://script.google.com/macros/s/AKfycbxmteEFbHN2f-iczl5LlnG5qwBeJ_MT_KLKRhPQe9p94BA0TfnhkTcU0ixkMXyZ7p4cFw/exec`,
       {
         method: "POST",
         headers: {

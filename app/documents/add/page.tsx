@@ -55,7 +55,7 @@ export default function AddDocument() {
 
   const fetchMasterData = async () => {
     try {
-      const scriptUrl = "https://script.google.com/macros/s/AKfycbxspyd0vmsjNnBkXLQmGc8FG-AQUV1cI1FDl4dZKfLgDSgjMGHwJ-VUkSIvXDWeXQn73A/exec";
+      const scriptUrl = "https://script.google.com/macros/s/AKfycbxmteEFbHN2f-iczl5LlnG5qwBeJ_MT_KLKRhPQe9p94BA0TfnhkTcU0ixkMXyZ7p4cFw/exec";
       const response = await fetch(`${scriptUrl}?sheet=Master&action=fetch`);
       
       if (!response.ok) {
@@ -222,7 +222,7 @@ export default function AddDocument() {
   };
 
   const uploadFileToGoogleDrive = async (file: File): Promise<string> => {
-    const scriptUrl = "https://script.google.com/macros/s/AKfycbxspyd0vmsjNnBkXLQmGc8FG-AQUV1cI1FDl4dZKfLgDSgjMGHwJ-VUkSIvXDWeXQn73A/exec";
+    const scriptUrl = "https://script.google.com/macros/s/AKfycbxmteEFbHN2f-iczl5LlnG5qwBeJ_MT_KLKRhPQe9p94BA0TfnhkTcU0ixkMXyZ7p4cFw/exec";
 
     try {
       const base64String = await new Promise<string>((resolve, reject) => {
@@ -240,7 +240,7 @@ export default function AddDocument() {
       formData.append('action', 'uploadFile');
       formData.append('fileName', file.name);
       formData.append('mimeType', file.type);
-      formData.append('folderId', '13TaqHAskPZBkNRW2-ODbaLLvndBWFC6d');
+      formData.append('folderId', '1qV_NznaBi1hQyfb0vW_B2GoJbpEBhGwK');
       formData.append('base64Data', base64String);
 
       const response = await fetch(scriptUrl, {
@@ -270,7 +270,7 @@ const handleSubmit = async (e: React.FormEvent) => {
 
   try {
     setIsSubmitting(true);
-    const scriptUrl = "https://script.google.com/macros/s/AKfycbxspyd0vmsjNnBkXLQmGc8FG-AQUV1cI1FDl4dZKfLgDSgjMGHwJ-VUkSIvXDWeXQn73A/exec";
+    const scriptUrl = "https://script.google.com/macros/s/AKfycbxmteEFbHN2f-iczl5LlnG5qwBeJ_MT_KLKRhPQe9p94BA0TfnhkTcU0ixkMXyZ7p4cFw/exec";
 
     const serialResponse = await fetch(`${scriptUrl}?action=getNextSerials`);
 

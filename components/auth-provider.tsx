@@ -79,7 +79,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const login = async (username: string, password: string): Promise<boolean> => {
     try {
       const response = await fetch(
-        `https://script.google.com/macros/s/AKfycbxspyd0vmsjNnBkXLQmGc8FG-AQUV1cI1FDl4dZKfLgDSgjMGHwJ-VUkSIvXDWeXQn73A/exec?sheet=Pass&action=fetch`
+        `https://script.google.com/macros/s/AKfycbxmteEFbHN2f-iczl5LlnG5qwBeJ_MT_KLKRhPQe9p94BA0TfnhkTcU0ixkMXyZ7p4cFw/exec?sheet=Pass&action=fetch`
       );
       
       if (!response.ok) {

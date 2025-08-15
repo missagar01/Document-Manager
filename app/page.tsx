@@ -28,7 +28,7 @@ import { Progress } from "@/components/ui/progress"
 import { Badge } from "@/components/ui/badge"
 import { toast } from "@/components/ui/use-toast"
 
-const SHEET_API_URL = 'https://script.google.com/macros/s/AKfycbxspyd0vmsjNnBkXLQmGc8FG-AQUV1cI1FDl4dZKfLgDSgjMGHwJ-VUkSIvXDWeXQn73A/exec';
+const SHEET_API_URL = 'https://script.google.com/macros/s/AKfycbxmteEFbHN2f-iczl5LlnG5qwBeJ_MT_KLKRhPQe9p94BA0TfnhkTcU0ixkMXyZ7p4cFw/exec';
 
 type Document = {
   id: string;

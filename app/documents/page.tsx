@@ -266,13 +266,13 @@ useEffect(() => {
       const [documentsResponse, renewalsResponse, masterResponse] =
         await Promise.all([
           fetch(
-            "https://script.google.com/macros/s/AKfycbxspyd0vmsjNnBkXLQmGc8FG-AQUV1cI1FDl4dZKfLgDSgjMGHwJ-VUkSIvXDWeXQn73A/exec?sheet=Documents"
+            "https://script.google.com/macros/s/AKfycbxmteEFbHN2f-iczl5LlnG5qwBeJ_MT_KLKRhPQe9p94BA0TfnhkTcU0ixkMXyZ7p4cFw/exec?sheet=Documents"
           ),
           fetch(
-            "https://script.google.com/macros/s/AKfycbxspyd0vmsjNnBkXLQmGc8FG-AQUV1cI1FDl4dZKfLgDSgjMGHwJ-VUkSIvXDWeXQn73A/exec?sheet=Updated Renewal"
+            "https://script.google.com/macros/s/AKfycbxmteEFbHN2f-iczl5LlnG5qwBeJ_MT_KLKRhPQe9p94BA0TfnhkTcU0ixkMXyZ7p4cFw/exec?sheet=Updated Renewal"
           ),
           fetch(
-            "https://script.google.com/macros/s/AKfycbxspyd0vmsjNnBkXLQmGc8FG-AQUV1cI1FDl4dZKfLgDSgjMGHwJ-VUkSIvXDWeXQn73A/exec?sheet=Master"
+            "https://script.google.com/macros/s/AKfycbxmteEFbHN2f-iczl5LlnG5qwBeJ_MT_KLKRhPQe9p94BA0TfnhkTcU0ixkMXyZ7p4cFw/exec?sheet=Master"
           ),
         ]);
 
@@ -502,7 +502,7 @@ useEffect(() => {
         formData.append("deletionMarker", "DELETED"); // Explicitly send the deletion marker
 
         const response = await fetch(
-          "https://script.google.com/macros/s/AKfycbxspyd0vmsjNnBkXLQmGc8FG-AQUV1cI1FDl4dZKfLgDSgjMGHwJ-VUkSIvXDWeXQn73A/exec",
+          "https://script.google.com/macros/s/AKfycbxmteEFbHN2f-iczl5LlnG5qwBeJ_MT_KLKRhPQe9p94BA0TfnhkTcU0ixkMXyZ7p4cFw/exec",
           {
             method: "POST",
             body: formData,
@@ -613,7 +613,7 @@ useEffect(() => {
         formData.append("timestamp", new Date().toISOString()); // Current timestamp for new entries
 
         const response = await fetch(
-          "https://script.google.com/macros/s/AKfycbxspyd0vmsjNnBkXLQmGc8FG-AQUV1cI1FDl4dZKfLgDSgjMGHwJ-VUkSIvXDWeXQn73A/exec",
+          "https://script.google.com/macros/s/AKfycbxmteEFbHN2f-iczl5LlnG5qwBeJ_MT_KLKRhPQe9p94BA0TfnhkTcU0ixkMXyZ7p4cFw/exec",
           {
             method: "POST",
             body: formData,
@@ -806,7 +806,7 @@ const filteredDocuments = documents
         );
 
         const response = await fetch(
-          "https://script.google.com/macros/s/AKfycbxspyd0vmsjNnBkXLQmGc8FG-AQUV1cI1FDl4dZKfLgDSgjMGHwJ-VUkSIvXDWeXQn73A/exec",
+          "https://script.google.com/macros/s/AKfycbxmteEFbHN2f-iczl5LlnG5qwBeJ_MT_KLKRhPQe9p94BA0TfnhkTcU0ixkMXyZ7p4cFw/exec",
           {
             method: "POST",
             body: formData,
@@ -865,7 +865,7 @@ const handleShareWhatsApp = async (number: string) => {
     formData.append("documents", JSON.stringify(documentsData));
 
     const response = await fetch(
-      "https://script.google.com/macros/s/AKfycbxspyd0vmsjNnBkXLQmGc8FG-AQUV1cI1FDl4dZKfLgDSgjMGHwJ-VUkSIvXDWeXQn73A/exec",
+      "https://script.google.com/macros/s/AKfycbxmteEFbHN2f-iczl5LlnG5qwBeJ_MT_KLKRhPQe9p94BA0TfnhkTcU0ixkMXyZ7p4cFw/exec",
       {
         method: "POST",
         body: formData,
